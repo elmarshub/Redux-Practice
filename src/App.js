@@ -3,10 +3,6 @@ import Customer from "./features/customers/Customer";
 import AccountOperations from "./features/accounts/AccountOperations";
 import BalanceDisplay from "./features/accounts/BalanceDisplay";
 import { useSelector } from "react-redux";
-import { createRequire } from 'module';
-
-const require = createRequire(import.meta.url);
-
 function App() {
   const fullName = useSelector((state) => state.customer.fullName);
 
